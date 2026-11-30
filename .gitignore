@@ -1,0 +1,8 @@
+# Windows junk
+*.log
+Thumbs.db
+desktop.ini
+.env
+
+# 打包产物（可由 README 中的命令本地生成）
+*.exe
